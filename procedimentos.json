@@ -1,0 +1,79 @@
+[
+  {
+    "id": "POP-001",
+    "titulo": "Tratamento de divergência de inventário",
+    "termos": [
+      "divergencia",
+      "divergência",
+      "inventario",
+      "inventário",
+      "contagem",
+      "estoque fisico",
+      "estoque físico"
+    ],
+    "etapas": [
+      "Verifique se o SKU e a unidade de medida da contagem correspondem ao cadastro.",
+      "Realize uma recontagem física, preferencialmente por uma segunda pessoa.",
+      "Confira recebimentos, separações, devoluções e movimentações ainda não registradas.",
+      "Registre a evidência e encaminhe a divergência para aprovação do responsável.",
+      "Somente efetue ajuste no sistema após autorização conforme a política da operação."
+    ]
+  },
+  {
+    "id": "POP-002",
+    "titulo": "Produto sem endereço ou em endereço incorreto",
+    "termos": [
+      "endereco",
+      "endereço",
+      "localizacao",
+      "localização",
+      "armazenagem",
+      "porta pallet",
+      "porta-pallet"
+    ],
+    "etapas": [
+      "Confirme o SKU, a descrição e a unidade do produto.",
+      "Faça a busca física nas posições próximas e nas áreas de pulmão ou picking autorizadas.",
+      "Verifique se houve transferência ainda não registrada.",
+      "Identifique e sinalize o endereço correto conforme o padrão de armazenagem.",
+      "Solicite a atualização do cadastro ao responsável autorizado e valide a alteração."
+    ]
+  },
+  {
+    "id": "POP-003",
+    "titulo": "Separação de produtos",
+    "termos": [
+      "separacao",
+      "separação",
+      "picking",
+      "pedido",
+      "conferencia",
+      "conferência"
+    ],
+    "etapas": [
+      "Consulte a ordem de separação e confirme SKU, descrição e quantidade.",
+      "Localize o endereço indicado no sistema.",
+      "Confira o produto e a quantidade antes de movimentar.",
+      "Registre a baixa ou confirmação no sistema conforme o procedimento local.",
+      "Encaminhe divergências para conferência antes da expedição."
+    ]
+  },
+  {
+    "id": "POP-004",
+    "titulo": "Recebimento de materiais",
+    "termos": [
+      "recebimento",
+      "entrada",
+      "fornecedor",
+      "nota fiscal",
+      "avaria"
+    ],
+    "etapas": [
+      "Compare o material recebido com o pedido e o documento fiscal.",
+      "Confira SKU, descrição, unidade e quantidade.",
+      "Registre avarias ou divergências com evidências.",
+      "Identifique o material e encaminhe para o endereço definido.",
+      "Conclua o registro de entrada conforme as permissões da operação."
+    ]
+  }
+]

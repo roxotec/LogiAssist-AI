@@ -1,0 +1,26 @@
+[
+  {
+    "nome": "Acuracidade de estoque",
+    "descricao": "Mede a proporção de itens ou posições em que o saldo físico coincide com o saldo do sistema.",
+    "formula": "(itens sem divergência / total de itens contados) x 100",
+    "observacao": "Defina previamente se a medição será por SKU, endereço ou unidade."
+  },
+  {
+    "nome": "Divergência absoluta",
+    "descricao": "Diferença em unidades entre a quantidade física e a quantidade registrada no sistema.",
+    "formula": "quantidade física - quantidade do sistema",
+    "observacao": "Resultado negativo indica falta física; positivo indica sobra física."
+  },
+  {
+    "nome": "Giro de estoque",
+    "descricao": "Indica quantas vezes o estoque é renovado em determinado período.",
+    "formula": "custo dos produtos vendidos no período / estoque médio",
+    "observacao": "Use valores e períodos comparáveis."
+  },
+  {
+    "nome": "Cobertura de estoque",
+    "descricao": "Estimativa de quanto tempo o estoque atual consegue atender à demanda.",
+    "formula": "estoque disponível / consumo médio diário",
+    "observacao": "A unidade do resultado depende da unidade de tempo usada no consumo."
+  }
+]

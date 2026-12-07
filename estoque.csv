@@ -1,0 +1,7 @@
+sku,produto,categoria,quantidade_sistema,endereco,estoque_minimo,unidade
+ACR-003,Chapa Acrílica 3mm,Acrílico,100,A01-01,20,un
+POL-001,Policarbonato Compacto,Policarbonato,50,B02-03,10,un
+PET-002,PETG Transparente,PETG,80,C03-02,15,un
+PSA-004,Poliestireno PSAI,Poliestireno,35,A02-01,10,un
+PVC-005,PVC Expandido,PVC,22,D01-04,8,un
+ABS-006,ABS Dupla Camada,ABS,12,D02-02,10,un
